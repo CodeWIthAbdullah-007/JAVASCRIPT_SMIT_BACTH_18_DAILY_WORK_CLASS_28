@@ -1,2 +1,24 @@
-# JAVASCRIPT_SMIT_BACTH_18_DAILY_WORK_CLASS_28
-JavaScript SMIT Batch 18 Daily Work Class 28 focuses on practical coding exercises and real-world examples. It covers core JavaScript concepts such as variables, functions, DOM manipulation, events, and logic building. Students enhance problem-solving skills, write clean code, and strengthen their understanding through hands-on daily class practice
+# JavaScript SMIT Batch 18 – Daily Work (Class 28)
+
+## 📌 Description
+This repository contains the daily class work for JavaScript SMIT Batch 18, Class 28. It focuses on practicing core JavaScript concepts through hands-on examples and exercises.
+
+## 🚀 Topics Covered
+- JavaScript Basics
+- Variables and Data Types
+- Functions
+- DOM Manipulation
+- Events Handling
+- Logic Building
+
+## 🛠️ Tools Used
+- HTML
+- CSS
+- JavaScript
+- VS Code
+
+## 📚 Purpose
+The purpose of this work is to improve understanding of JavaScript concepts and enhance problem-solving skills through daily practice.
+
+## 👨‍💻 Author
+SMIT Batch 18 Student
